@@ -5,25 +5,25 @@
 
 export type SponsorMode = 'rail' | 'both' | 'inline';
 
-export const SITE_URL = 'https://botdirectory.ai';
-export const API_URL = 'https://api.botdirectory.ai';
+export const SITE_URL = 'https://botdirectory.cyou';
+export const API_URL = 'https://api.botdirectory.cyou';
 export const SITE_INFO_LAST_MODIFIED = '2026-08-26';
 
 export const SITE = {
   /** Wordmark shown in the header, footer and `<title>` suffix. */
-  wordmark: 'botdirectory.ai',
+  wordmark: 'botdirectory.cyou',
   /** Canonical origin (no trailing slash). */
   url: SITE_URL,
   /** Default meta description / footer blurb. */
-  tagline: 'Ready-to-use prompts for Grok Bot, Rakazo, and other AI agents. Copy one, connect your tools, done.',
+  tagline: 'Ready-to-use prompts for Grok Bot, Muse, and other AI agents. Copy one, connect your tools, done.',
   /** X handle the mention bot listens on. */
-  xHandle: '@botdirectoryai',
-  xUrl: 'https://x.com/botdirectoryai',
-  contactEmail: 'elie@getinboxzero.com',
+  xHandle: '@botdirectorycyo',
+  xUrl: 'https://x.com/botdirectorycyo',
+  contactEmail: 'contact@botdirectory.cyou',
 
   /** Public GitHub repository. */
-  repoUrl: 'https://github.com/elie222/botdirectory.ai',
-  contributingUrl: 'https://github.com/elie222/botdirectory.ai/blob/main/CONTRIBUTING.md',
+  repoUrl: 'https://github.com/sumijutt/botdirectory.cyou',
+  contributingUrl: 'https://github.com/sumijutt/botdirectory.cyou/blob/main/CONTRIBUTING.md',
 
   /** Products linked from the header / footer / copy. */
   rakazoUrl: 'https://rakazo.com?utm_source=botdirectory.ai&utm_medium=referral',
@@ -31,11 +31,11 @@ export const SITE = {
   grokUrl: 'https://grok.com?utm_source=botdirectory.ai&utm_medium=referral',
   inboxZeroUrl: 'https://getinboxzero.com?utm_source=botdirectory.ai&utm_medium=referral',
 
-  copyrightHolder: 'Inbox Zero Inc.',
+  copyrightHolder: 'cSofts Inc.',
   copyrightYear: 2026,
 
   /** Where "Sponsor" points until a real booking flow exists. */
-  sponsorContactUrl: 'mailto:elie@getinboxzero.com',
+  sponsorContactUrl: 'mailto:sponsor@botdirectory.cyou',
 } as const;
 
 export const SPONSORING = {
