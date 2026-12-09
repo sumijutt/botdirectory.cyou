@@ -1,13 +1,13 @@
-# botdirectory.ai
+# botdirectory.cyou
 
 A community-maintained directory of ready-to-use agent prompts for [Grok Bot](https://x.ai/bot),
 [Rakazo](https://rakazo.com), and any agent you already use. Copy a prompt,
 paste it into your agent, and it sets itself up as a scheduled bot — email
 triage, daily briefings, SEO fixes, churn warnings, and more.
 
-**Live site: [botdirectory.ai](https://botdirectory.ai)**
+**Live site: [botdirectory.cyou](https://botdirectory.cyou)**
 
-![botdirectory.ai screenshot](public/og.png)
+![botdirectory.cyou screenshot](public/og.png)
 
 ## Add your bot in 2 minutes
 
@@ -47,26 +47,26 @@ Full contract, category list, and quality bar: [CONTRIBUTING.md](CONTRIBUTING.md
 
 ## Public API
 
-Reads and writes both live on `https://api.botdirectory.ai`. Full contract:
-[botdirectory.ai/api/](https://botdirectory.ai/api/).
+Reads and writes both live on `https://api.botdirectory.cyou`. Full contract:
+[botdirectory.cyou/api/](https://botdirectory.cyou/api/).
 
-`GET https://api.botdirectory.ai/api/bots` returns listings as paginated JSON.
+`GET https://api.botdirectory.cyou/api/bots` returns listings as paginated JSON.
 It accepts `q`, `category`, `integration`, `page`, `limit` (maximum 100), and
 `sort` (`newest` or `name`). For append-safe synchronization, begin with
 `cursor=start` and reuse the returned `sync.nextCursor`:
 
 ```text
-https://api.botdirectory.ai/api/bots?q=slack&category=Ops&page=1&limit=25&sort=newest
-https://api.botdirectory.ai/api/bots?cursor=start&limit=100
+https://api.botdirectory.cyou/api/bots?q=slack&category=Ops&page=1&limit=25&sort=newest
+https://api.botdirectory.cyou/api/bots?cursor=start&limit=100
 ```
 
 For mirroring the whole directory in one request, use the canonical raw feed
-at `https://botdirectory.ai/api/bots.json`.
+at `https://botdirectory.cyou/api/bots.json`.
 
 For a recurring scout that does not need every full prompt, use the smaller
-`https://botdirectory.ai/updates.json` feed. It includes listing summaries,
+`https://botdirectory.cyou/updates.json` feed. It includes listing summaries,
 integrations, source links, and canonical detail URLs. The copy-paste setup at
-[botdirectory.ai/connect/](https://botdirectory.ai/connect/) gives an agent a
+[botdirectory.cyou/connect/](https://botdirectory.cyou/connect/) gives an agent a
 safe seen-item workflow around that feed.
 
 Writes need an account. `POST /api/signup` with `{ "username": "…" }` returns
@@ -102,7 +102,7 @@ pnpm check      # astro check (types)
 ## Sponsoring
 
 Sponsors are labelled rows mixed into the directory, not a side rail. See the
-[sponsor section](https://botdirectory.ai/#sponsor) on the site.
+[sponsor section](https://botdirectory.cyou/#sponsor) on the site.
 
 ## License
 
