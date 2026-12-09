@@ -4,8 +4,8 @@
   "compatibility_date": "2026-08-01",
   "compatibility_flags": ["assets_navigation_has_no_effect"],
   "routes": [
-    { "pattern": "botdirectory.ai", "custom_domain": true },
-    { "pattern": "www.botdirectory.ai", "custom_domain": true }
+    { "pattern": "botdirectory.cyou", "custom_domain": true },
+    { "pattern": "www.botdirectory.cyou", "custom_domain": true }
   ],
   // Static Astro output with a small Worker for content negotiation and discovery.
   "assets": {
